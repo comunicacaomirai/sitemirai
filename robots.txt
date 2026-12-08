@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.miraicomunicacao.com.br/sitemap.xml
